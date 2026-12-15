@@ -1,6 +1,7 @@
 package uk.gov.justice.digital.hmpps.hmppsidentifyremandperiodsapi.config
 
 import com.fasterxml.jackson.databind.ObjectMapper
+import com.fasterxml.jackson.datatype.jsr310.JavaTimeModule
 import org.springframework.beans.factory.annotation.Value
 import org.springframework.context.annotation.Bean
 import org.springframework.context.annotation.Configuration
@@ -72,5 +73,5 @@ class WebClientConfiguration(
   }
 
   @Bean
-  fun objectMapper(): ObjectMapper = ObjectMapper().findAndRegisterModules()
+  fun objectMapper(): ObjectMapper = ObjectMapper().registerModule(JavaTimeModule()).findAndRegisterModules()
 }
