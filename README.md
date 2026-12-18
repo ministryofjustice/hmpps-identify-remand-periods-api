@@ -3,3 +3,4 @@
 [![CircleCI](https://circleci.com/gh/ministryofjustice/hmpps-identify-remand-periods-api/tree/main.svg?style=svg)](https://circleci.com/gh/ministryofjustice/hmpps-identify-remand-periods-api)
 [![Docker Repository on Quay](https://quay.io/repository/hmpps/hmpps-identify-remand-periods-api/status "Docker Repository on Quay")](https://quay.io/repository/hmpps/hmpps-identify-remand-periods-api)
 [![API docs](https://img.shields.io/badge/API_docs_-view-85EA2D.svg?logo=swagger)](https://hmpps-identify-remand-periods-api-dev.hmpps.service.justice.gov.uk/webjars/swagger-ui/index.html?configUrl=/v3/api-docs)
+[![Github Pages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white)](https://ministryofjustice.github.io/hmpps-identify-remand-periods-api)
