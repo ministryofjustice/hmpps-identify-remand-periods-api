@@ -1,0 +1,13 @@
+services:
+  identify-remand-db:
+    image: postgres:18
+    networks:
+      - hmpps
+    ports:
+      - "5432:5432"
+    environment:
+      - POSTGRES_PASSWORD=identify-remand
+      - POSTGRES_USER=identify-remand
+      - POSTGRES_DB=identify-remand
+networks:
+  hmpps:
